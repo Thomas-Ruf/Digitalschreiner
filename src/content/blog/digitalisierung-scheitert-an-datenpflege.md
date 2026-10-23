@@ -5,7 +5,7 @@ bullets:
   - "Ursache Nr. 1 bei Pannen: Nicht ERP- oder CAD-Software versagt, sondern veraltete Preise, Stundensätze und Bauteilbibliotheken im Hintergrund."
   - "Stamm- vor Bewegungsdaten: Nur wenn das Fundament (Artikel, Kalkulation, CAD-Makros) stimmt, liefern laufende Auftragsdaten verlässliche Zahlen."
   - "Praxis-Routine statt Grossprojekt: Mit klaren Zuständigkeiten, festen Zeitfenstern und dem 80/20-Prinzip gelingt die Pflege im Alltag."
-date: 2026-10-13T15:40:00+02:00
+date: 2026-10-23T15:00:00+02:00
 image: "/images/datenpflege.svg"
 tags: ["Stammdaten", "Bewegungsdaten", "ERP", "CAD", "Digitalisierung"]
 ---
