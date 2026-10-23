@@ -13,6 +13,10 @@ const fmt = (d: Date) => d.toLocaleDateString('de-CH', { day: 'numeric', month: 
 const date = fmt(post.data.date);
 const updated = post.data.updated ? fmt(post.data.updated) : null;
 const url = `${SITE.url}/blog/${post.id}/`;
+const splitBullet = (b: string) => {
+  const idx = b.indexOf(':');
+  return idx > 0 ? { lead: b.slice(0, idx + 1), body: b.slice(idx + 1) } : { lead: '', body: b };
+};
 const schema = {
   '@context': 'https://schema.org',
   '@type': 'BlogPosting',
@@ -35,8 +39,40 @@ const schema = {
       <a class="back" href="/">← Alle Beiträge</a>
       <h1>{post.data.title}</h1>
       <div class="meta">Von {AUTHOR.name} · <time datetime={post.data.date.toISOString()}>{date}</time>{updated && <span>· aktualisiert am {updated}</span>} {post.data.tags.map((t) => <span class="tag">{t}</span>)}</div>
-      {post.data.image && <img class="cover" src={post.data.image} alt={post.data.title} />}
-      <Content />
+
+      <section class="tldr-box" aria-label="Zusammenfassung des Beitrags">
+        <div class="tldr-content">
+          <div class="tldr-header">
+            <span class="tldr-badge">Auf einen Blick</span>
+            <span class="tldr-sub">Worum es in diesem Beitrag geht</span>
+          </div>
+          {post.data.bullets && post.data.bullets.length > 0 ? (
+            <ul class="summary-bullets">
+              {post.data.bullets.map((b) => {
+                const { lead, body } = splitBullet(b);
+                return (
+                  <li>
+                    {lead ? <><strong>{lead}</strong>{body}</> : body}
+                  </li>
+                );
+              })}
+            </ul>
+          ) : (
+            <p class="tldr-fallback">{post.data.description}</p>
+          )}
+        </div>
+        {post.data.image && (
+          <figure class="tldr-figure">
+            <img class="cover" src={post.data.image} alt={`Übersichtsgrafik: ${post.data.title}`} width="920" height="400" loading="eager" decoding="async" />
+          </figure>
+        )}
+        <a class="tldr-more" href="#artikel-inhalt">Interessiert? Im Detail weiterlesen ↓</a>
+      </section>
+
+      <div id="artikel-inhalt" class="article-body">
+        <Content />
+      </div>
+
       <aside class="author-box">
         <div class="avatar">TR</div>
         <div>

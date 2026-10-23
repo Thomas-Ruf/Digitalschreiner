@@ -4,6 +4,10 @@ import Base from '../layouts/Base.astro';
 const posts = (await getCollection('blog', ({ data }) => !data.draft))
   .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
 const fmt = (d: Date) => d.toLocaleDateString('de-CH', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Europe/Zurich' });
+const splitBullet = (b: string) => {
+  const idx = b.indexOf(':');
+  return idx > 0 ? { lead: b.slice(0, idx + 1), body: b.slice(idx + 1) } : { lead: '', body: b };
+};
 ---
 <Base>
   <div class="container">
@@ -14,13 +18,43 @@ const fmt = (d: Date) => d.toLocaleDateString('de-CH', { day: 'numeric', month: 
     </section>
     <h2 class="section-title">Neueste Beiträge</h2>
     <ul class="post-list">
-      {posts.map((post) => (
+      {posts.map((post, i) => (
         <li>
           <a class="card" href={`/blog/${post.id}/`}>
-            {post.data.image && <img src={post.data.image} alt="" loading="lazy" />}
-            <div class="meta">{fmt(post.data.date)} {post.data.tags.map((t) => <span class="tag">{t}</span>)}</div>
+            <div class="meta">
+              <span>{fmt(post.data.date)}</span>
+              {post.data.tags.map((t) => <span class="tag">{t}</span>)}
+            </div>
             <h2>{post.data.title}</h2>
-            <p>{post.data.description}</p>
+            {post.data.bullets && post.data.bullets.length > 0 ? (
+              <div class="card-summary">
+                <span class="summary-label">Auf einen Blick:</span>
+                <ul class="summary-bullets">
+                  {post.data.bullets.map((b) => {
+                    const { lead, body } = splitBullet(b);
+                    return (
+                      <li>
+                        {lead ? <><strong>{lead}</strong>{body}</> : body}
+                      </li>
+                    );
+                  })}
+                </ul>
+              </div>
+            ) : (
+              <p class="card-desc">{post.data.description}</p>
+            )}
+            {post.data.image && (
+              <img
+                class="card-img"
+                src={post.data.image}
+                alt={`Grafik: ${post.data.title}`}
+                width="920"
+                height="400"
+                loading={i === 0 ? 'eager' : 'lazy'}
+                decoding="async"
+              />
+            )}
+            <span class="read-more">Interessiert? Beitrag weiterlesen →</span>
           </a>
         </li>
       ))}

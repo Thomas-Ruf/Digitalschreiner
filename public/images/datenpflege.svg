@@ -1,1 +1,92 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900"><rect width="1600" height="900" fill="#0B1220"/><g fill="none" stroke="#fff" stroke-opacity=".06"><path d="M0 150H1600M0 300H1600M0 450H1600M0 600H1600M0 750H1600M200 0V900M400 0V900M600 0V900M800 0V900M1000 0V900M1200 0V900M1400 0V900"/></g><g transform="translate(330 250)"><rect width="420" height="400" rx="28" fill="#162033"/><rect x="40" y="50" width="340" height="36" rx="8" fill="#fff"/><rect x="40" y="120" width="340" height="36" rx="8" fill="#fff" fill-opacity=".8"/><rect x="40" y="190" width="220" height="36" rx="8" fill="#fff" fill-opacity=".5"/><rect x="40" y="260" width="280" height="36" rx="8" fill="#fff" fill-opacity=".25"/><rect x="40" y="330" width="150" height="36" rx="8" fill="#fff" fill-opacity=".1"/></g><g transform="translate(850 250)"><rect width="420" height="400" rx="28" fill="#162033"/><rect x="40" y="50" width="340" height="36" rx="8" fill="#2DD4BF"/><rect x="40" y="120" width="340" height="36" rx="8" fill="#2DD4BF"/><rect x="40" y="190" width="340" height="36" rx="8" fill="#2DD4BF"/><rect x="40" y="260" width="340" height="36" rx="8" fill="#2DD4BF"/><rect x="40" y="330" width="340" height="36" rx="8" fill="#2DD4BF"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" role="img" aria-label="Vergleich: Ungepflegte Daten vs. gepflegte Stamm- und Bewegungsdaten in der Schreinerei">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="100%" stop-color="#111C30"/>
+    </linearGradient>
+    <linearGradient id="tealCard" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#132A34"/>
+      <stop offset="100%" stop-color="#0F212B"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="920" height="400" fill="url(#bg)"/>
+
+  <!-- Subtle background grid -->
+  <g stroke="#ffffff" stroke-opacity="0.04" stroke-width="1">
+    <path d="M0 80H920M0 160H920M0 240H920M0 320H920"/>
+    <path d="M184 0V400M368 0V400M552 0V400M736 0V400"/>
+  </g>
+
+  <!-- Left Card: Ohne Datenpflege -->
+  <g transform="translate(16, 16)">
+    <rect width="426" height="368" rx="18" fill="#172033" stroke="#334155" stroke-width="2"/>
+    <rect x="18" y="16" width="218" height="34" rx="8" fill="#3B1D2A"/>
+    <circle cx="36" cy="33" r="6.5" fill="#F87171"/>
+    <text x="51" y="39" fill="#FCA5A5" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="17" font-weight="700" letter-spacing="0.4">OHNE DATENPFLEGE</text>
+
+    <!-- Row 1 -->
+    <rect x="18" y="62" width="390" height="66" rx="10" fill="#1E293B"/>
+    <rect x="30" y="81" width="28" height="28" rx="7" fill="#451A24"/>
+    <path d="M39 90L49 100M49 90L39 100" stroke="#F87171" stroke-width="2.8" stroke-linecap="round"/>
+    <text x="70" y="91" fill="#F8FAFC" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="19.5" font-weight="600">Veraltete ERP-Stammdaten</text>
+    <text x="70" y="114" fill="#94A3B8" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="15.5">Alte Preise &amp; Stundensätze in Offerten</text>
+
+    <!-- Row 2 -->
+    <rect x="18" y="138" width="390" height="66" rx="10" fill="#1E293B"/>
+    <rect x="30" y="157" width="28" height="28" rx="7" fill="#451A24"/>
+    <path d="M39 166L49 176M49 166L39 176" stroke="#F87171" stroke-width="2.8" stroke-linecap="round"/>
+    <text x="70" y="167" fill="#F8FAFC" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="19.5" font-weight="600">Lücken im CAD / CAM</text>
+    <text x="70" y="190" fill="#94A3B8" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="15.5">Fehlende Beschläge &amp; Kanten stoppen AVOR</text>
+
+    <!-- Row 3 -->
+    <rect x="18" y="214" width="390" height="66" rx="10" fill="#1E293B"/>
+    <rect x="30" y="233" width="28" height="28" rx="7" fill="#451A24"/>
+    <path d="M39 242L49 252M49 242L39 252" stroke="#F87171" stroke-width="2.8" stroke-linecap="round"/>
+    <text x="70" y="243" fill="#F8FAFC" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="19.5" font-weight="600">Keine Nachkalkulation</text>
+    <text x="70" y="266" fill="#94A3B8" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="15.5">Zeitfresser bleiben im Alltag unsichtbar</text>
+
+    <!-- Result Box Left -->
+    <rect x="18" y="294" width="390" height="54" rx="10" fill="#2D1924" stroke="#7F1D1D" stroke-width="1.5"/>
+    <text x="213" y="327" text-anchor="middle" fill="#FCA5A5" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="19" font-weight="700">Folge: Nacharbeit &amp; Margenverlust</text>
+  </g>
+
+  <!-- Center Arrow Badge -->
+  <g transform="translate(460, 200)">
+    <circle r="22" fill="#0D9488" stroke="#0B1220" stroke-width="4.5"/>
+    <path d="M-8 0H8M2 -6L8 0L2 6" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Right Card: Mit sauberer Datenbasis -->
+  <g transform="translate(478, 16)">
+    <rect width="426" height="368" rx="18" fill="url(#tealCard)" stroke="#0D9488" stroke-width="2.5"/>
+    <rect x="18" y="16" width="248" height="34" rx="8" fill="#0F3D3A"/>
+    <circle cx="36" cy="33" r="6.5" fill="#2DD4BF"/>
+    <text x="51" y="39" fill="#5EEAD4" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="17" font-weight="700" letter-spacing="0.4">MIT SAUBERER DATENBASIS</text>
+
+    <!-- Row 1 -->
+    <rect x="18" y="62" width="390" height="66" rx="10" fill="#16353F"/>
+    <rect x="30" y="81" width="28" height="28" rx="7" fill="#0D9488"/>
+    <path d="M37 95L42 100L51 90" fill="none" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="70" y="91" fill="#FFFFFF" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="19.5" font-weight="600">Aktuelles Fundament im ERP</text>
+    <text x="70" y="114" fill="#CBD5E1" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="15.5">Verlässliche Materialpreise &amp; Stundensätze</text>
+
+    <!-- Row 2 -->
+    <rect x="18" y="138" width="390" height="66" rx="10" fill="#16353F"/>
+    <rect x="30" y="157" width="28" height="28" rx="7" fill="#0D9488"/>
+    <path d="M37 171L42 176L51 166" fill="none" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="70" y="167" fill="#FFFFFF" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="19.5" font-weight="600">Gepflegte 80/20-CAD-Standards</text>
+    <text x="70" y="190" fill="#CBD5E1" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="15.5">Fehlerfreie Stücklisten &amp; CNC-Programme</text>
+
+    <!-- Row 3 -->
+    <rect x="18" y="214" width="390" height="66" rx="10" fill="#16353F"/>
+    <rect x="30" y="233" width="28" height="28" rx="7" fill="#0D9488"/>
+    <path d="M37 247L42 252L51 242" fill="none" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="70" y="243" fill="#FFFFFF" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="19.5" font-weight="600">Klare Pflege-Routine im Team</text>
+    <text x="70" y="266" fill="#CBD5E1" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="15.5">Feste Verantwortliche &amp; Soll-Ist-Abgleich</text>
+
+    <!-- Result Box Right -->
+    <rect x="18" y="294" width="390" height="54" rx="10" fill="#0D9488"/>
+    <text x="213" y="327" text-anchor="middle" fill="#FFFFFF" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="19" font-weight="700">Ergebnis: Wirksamkeit durch Klarheit</text>
+  </g>
+</svg>

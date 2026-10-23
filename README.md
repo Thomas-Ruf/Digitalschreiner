@@ -12,9 +12,13 @@ Blog über Verbesserung und Digitalisierung im Schreinerhandwerk in der Schweiz.
 ---
 title: "Titel"
 description: "Kurzbeschreibung für Übersicht & Google"
+bullets:
+  - "Kernpunkt 1: Kurze Kernaussage auf einen Blick."
+  - "Kernpunkt 2: Zweiter wichtiger Punkt für den Leser."
+  - "Kernpunkt 3: Konkreter Nutzen oder Lösungsansatz."
 date: 2026-10-20
 updated: 2026-11-05               # optional: Datum der letzten Überarbeitung
-image: "/images/titelbild.jpg"   # optional
+image: "/images/titelbild.svg"   # optional: Übersichtsgrafik / Titelbild
 tags: ["CNC", "Lean"]
 draft: false                      # true = nicht veröffentlichen
 ---
