@@ -64,28 +64,6 @@
   - **Die Folgen:** Rückenschmerzen, Verspannungen im Nacken-/Schulterbereich, nachlassende Konzentration, langfristige Risiken für Herz-Kreislauf und Stoffwechsel.
   - **Wie man sich helfen kann (Lösungen):** Ergonomie am Arbeitsplatz (höhenverstellbarer Schreibtisch, dynamisches Sitzen), feste Bewegungsroutinen (z. B. 40-15-5-Regel: 40 Min. sitzen, 15 Min. stehen, 5 Min. bewegen), kurze Ausgleichsübungen/Stretching direkt am Platz, Alltags-Hacks (Telefonate im Stehen/Gehen, Wege in die Werkstatt bewusst nutzen).
 
-### 9. Investitionsrechnung in der Digitalisierung: Kostenfaktor oder echte Investition?
-- **Kernfrage:** Wie rechnet sich Digitalisierung (Software, Schnittstellen, Hardware, Schulung) im Handwerksbetrieb und warum greift der reine Blick auf die Anschaffungskosten zu kurz?
-- **Aspekte & Schwerpunkte:**
-  - **Kosten vs. Investition:** Warum Software-Abos (SaaS), ERP-Einführungen und Beratung oft als „laufende Kosten“ abgetan werden, während eine neue CNC-Maschine selbstverständlich als Investition gilt.
-  - **ROI (Return on Investment) berechnen:** Wie misst man den Nutzen? (Eingesparte Such- und Rückfragezeiten, weniger Fehler/Ausschuss in der Fertigung, schnellere Angebotserstellung, automatisierte Rechnungsprüfung).
-  - **Praxis-Rechenbeispiel:** Was kostet es den Betrieb, wenn 5 Mitarbeiter täglich nur 20 Minuten mit doppelter Datenpflege oder Zettelwirtschaft verlieren – gegenüber den Lizenz- und Einführungskosten einer sauberen digitalen Lösung?
-  - **Versteckte Kosten der Nicht-Digitalisierung:** Fachkräftemangel (Attraktivität als Arbeitgeber), Abhängigkeit von einzelnen Köpfen („Herrschaftswissen“), fehlende Nachkalkulation.
-
-### 10. Was kostet eine Serveranlage? (On-Premise vs. Cloud-Rechnung & die Realität im Schreinerhandwerk)
-- **Kernfrage:** Was kostet ein eigener lokaler Server im Betrieb wirklich, und warum kommt eine Schreinerei/Zimmerei trotz Cloud-Trend aktuell oft noch nicht ohne eigenen Server aus?
-- **Aspekte & Schwerpunkte:**
-  - **Einmalige Anschaffungskosten (ca. 8.000 € – 18.000 €):** Server-Hardware (3.000–6.500 €), Windows Server & CAL-Zugriffslizenzen + SQL-Datenbank (1.500–3.500 €), USV/Rack/Backup-NAS (1.000–2.500 €), Einrichtung durch IT-Systemhaus (2.500–5.500 €).
-  - **Laufende & versteckte Kosten (ca. 2.500 € – 5.000 € / Jahr):** 24/7-Stromverbrauch (450–900 €/Jahr), Wartungsverträge/Managed Services & Backup-Kontrolle (150–350 €/Monat).
-  - **5-Jahres-Fazit (TCO):** Ein eigener Server kostet über 5 Jahre real **20.000 € bis 40.000 €** (also **330 € – 650 € pro Monat**) – und muss nach 5–7 Jahren wieder ersetzt werden.
-  - **Die Realität im Schreinerhandwerk (Warum „100 % Cloud“ oft noch scheitert):**
-    - **Klassische Schreiner-ERPs sind oft noch nicht (echt) cloudfähig:** Viele etablierte Branchenlösungen basieren auf klassischen SQL-Datenbanken und Client-Server-Architekturen, die lokal im eigenen Netzwerk laufen müssen (oder in einer gemieteten Terminalserver-Umgebung nur behäbig funktionieren).
-    - **CAD-Bibliotheken & 3D-Daten sind in der Cloud viel zu träge:** Wenn das CAD beim Öffnen einer Zeichnung hunderte Beschläge, Texturen, 3D-Bauteile und Katalogdaten aus der Bibliothek lädt, zählt jede Millisekunde im lokalen Gigabit-Netzwerk. Über eine Cloud-Leitung wird das Arbeiten zur Geduldsprobe.
-    - **Direkte Maschinenanbindung (CNC / Zuschnitt):** Postprozessoren, Netzwerk-Freigaben zur Maschine und Lizenz-Dongles verlangen lokale Infrastruktur.
-  - **Die ehrliche Empfehlung für Betriebe heute:**
-    - Solange das gesetzte Schreiner-ERP und die CAD-Bibliotheken einen lokalen Server zwingend brauchen: **Sauber kalkulieren (die 350–650 €/Monat TCO ehrlich einpreisen!), nicht am falschen Ende sparen (schnelle SSDs/NVMe für CAD-Bibliotheken und SQL-Datenbank, sauberes 3-2-1-Backup).**
-    - **Hybride Entlastung:** Den lokalen Server schlank halten (nur für ERP-Datenbank, CAD-Bibliotheken und CNC-Übergabe) und alles, was ihn unnötig aufbläht und angreifbar macht (E-Mail-Server/Exchange, mobile Baustellen-Fotos, allgemeine Office-Dateien), in die Cloud (z. B. M365) auslagern.
-
 ### 11. Gesundheit am digitalen Arbeitsplatz (Ganzheitlicher Blick für Büro & AV)
 - **Kernfrage:** Wie gestaltet man einen modernen, gesunden Bildschirmarbeitsplatz in der Arbeitsvorbereitung (CAD/CAM) und im Büro – über das reine Sitzen hinaus?
 - **Aspekte & Schwerpunkte:**
@@ -112,28 +90,6 @@
   - **Phase 4 – Fertigung & Qualitätskontrolle:** Vollständige Stücklisten und CNC-Programme übergeben? Vorab-Zusammenbau / Funktionsprüfung in der Werkstatt erfolgt? Kommissionsweise gepackt (inkl. Montagematerial & Ersatzkanten/Pflegeset)?
   - **Phase 5 – Montage, Abnahme & Nachkalkulation:** Saubere Baustellenübergabe, gemeinsames Abnahmeprotokoll mit dem Kunden, Erfassung eventueller Regiearbeiten, zeitnahe Schlussrechnung und ehrliche Nachkalkulation (Soll/Ist-Stunden).
 
-### 14. Von der Datenpflege zur echten Kennzahl: Was bringen Kennzahlen wirklich – und warum nehmen sie einem die Arbeit nicht ab?
-- **Kernfrage:** Welche direkten Abhängigkeiten bestehen zwischen der täglichen Datenpflege und verlässlichen Unternehmenskennzahlen (KPIs), was bringen diese Zahlen konkret im Alltag – und warum sind sie ein Kompass, aber kein Ersatz für echte Arbeit?
-- **Aspekte & Schwerpunkte:**
-  - **Die Kausalkette (Ursache $\rightarrow$ Wirkung):** Aufzeigen, wie alles zusammenhängt (z. B. *Ungepflegte Einkaufspreise + ungenaue Zeiterfassung (BDE) $\rightarrow$ falsche Vor- und Nachkalkulation $\rightarrow$ verzerrter Deckungsbeitrag $\rightarrow$ Fehlentscheidungen bei Preisen oder Investitionen*).
-  - **Das „Garbage In, Garbage Out“-Prinzip:** Warum das beste ERP-Dashboard wertlos ist, wenn an der Basis (Stammdaten, Rückmeldungen aus Werkstatt/Montage, Materialbuchungen) geschlampt wird.
-  - **Was bringen Kennzahlen konkret? (Der praktische Nutzen):**
-    - *Schonungslose Transparenz statt Bauchgefühl:* Man sieht schwarz auf weiß, mit welchen Aufträgen (z. B. Küchen vs. Türen vs. Innenausbau) man wirklich Geld verdient und wo man heimlich drauflegt.
-    - *Frühwarnsystem:* Abweichungen bei Stunden, Materialeinsatz oder Produktivität fallen sofort auf – nicht erst, wenn der Steuerberater ein Jahr später die Bilanz vorlegt.
-    - *Sicherheit im Alltag:* Klare Preisuntergrenzen bei Verhandlungen, realistische Stundensätze und verlässliche Zeitvorgaben für die Arbeitsvorbereitung und Fertigung.
-  - **Wichtiger Realitäts-Check: Kennzahlen nehmen einem die Arbeit nicht ab!**
-    - Eine Kennzahl löst von alleine noch kein einziges Problem – gehobelt, geplant, montiert und geführt werden muss trotzdem.
-    - **Aber: Sie zeigen genau, *woran* man arbeiten muss (Diagnose-Werkzeug).** Statt im Nebel zu stochern oder an der falschen Stelle Druck zu machen, sieht man sofort den echten Engpass (z. B. *„Wir verlieren die Zeit nicht an der CNC, sondern beim Nachbessern auf der Montage oder durch unklare AV-Zeichnungen“*) und kann die Energie gezielt dort einsetzen, wo sie am meisten bewirkt.
-
-### 15. Versteckte Geldfresser im Schreineralltag: Wo der Gewinn zwischen Büro, Werkstatt und Baustelle versickert
-- **Kernfrage:** Warum bleibt trotz voller Auftragsbücher und fleißiger Mitarbeiter am Ende oft zu wenig Gewinn übrig – und wie stoppt man die typischen Geldfresser im operativen Ablauf (ganz ohne Steuerberater-Chinesisch)?
-- **Aspekte & Schwerpunkte:**
-  - **Geldfresser 1 – Unklare Arbeitsvorbereitung (AV):** Was es real kostet, wenn zwei Monteure auf der Baustelle eine Stunde ratlos vor einer Zeichnung stehen, telefonieren oder improvisieren müssen.
-  - **Geldfresser 2 – Die „Zweite Anfahrt“ & fehlende Kleinteile:** Warum ein vergessener Beschlag oder eine fehlende Blende durch Anfahrt, Rüstzeit und verzögerte Abnahme schnell die gesamte Marge eines Kleinauftrags auffrisst.
-  - **Geldfresser 3 – Verschenkte Regiearbeiten & Nachträge:** *„Könnt ihr da schnell noch…?“* – Warum Zusatzwünsche auf der Baustelle aus Gutmütigkeit oder fehlendem Prozess oft nicht aufgeschrieben und nie abgerechnet werden.
-  - **Geldfresser 4 – Die Schneckenpost zur Schlussrechnung:** Warum zwischen „Montage fertig“ und „Rechnung verschickt“ oft Wochen vergehen (weil Stundenzettel, Regieberichte oder Abnahmeprotokolle fehlen) und der Betrieb unnötig den Kunden vorfinanziert.
-  - **Geldfresser 5 – Umsatz-Illusion ohne Nachkalkulation:** Volle Werkstatt $\neq$ voller Gewinn. Warum man ohne kurzen Soll/Ist-Abgleich denselben Kalkulationsfehler beim nächsten Auftrag wieder macht.
-
 ### 16. Organisation am digitalen Arbeitsplatz: Schluss mit Suchzeiten, Datei-Chaos und Zettelwirtschaft
 - **Kernfrage:** Wie organisiert man seinen digitalen Arbeitsplatz in Büro und AV so, dass jeder Mitarbeiter jede Information (Pläne, E-Mails, Fotos, Stücklisten) in Sekunden findet – selbst wenn der Kollege im Urlaub oder krank ist?
 - **Aspekte & Schwerpunkte:**
@@ -142,16 +98,6 @@
   - **Digitale Notizen & Aufgaben statt Post-it-Friedhof:** Wie man Anrufe, Rückfragen und To-dos strukturiert erfasst (z. B. OneNote, Kanban-Board/Planner, ERP-Aufgaben), statt sie auf lose Zettel am Monitorrand zu kleben.
   - **Werkzeuge am PC beherrschen (Alltags-Hacks):** Fenster-Management auf 2–3 Bildschirmen, Textbausteine/Shortcuts für wiederkehrende Antworten, Vorlagen (Templates) im CAD und Office sauber pflegen.
   - **Der „Urlaubs-Test“:** Ist der digitale Arbeitsplatz so aufgeräumt, dass ein Kollege ein laufendes Projekt in 5 Minuten übernehmen kann, ohne dreimal im Urlaub anzurufen?
-
-### 17. Was kostet ein Fehler wirklich? (Die 1-10-100-Regel im Schreinerhandwerk)
-- **Kernfrage:** Warum ist ein Fehler am Ende der Kette (auf der Baustelle) um ein Vielfaches teurer als am Anfang (in der AV) – und wie viel Umsatz muss ein Betrieb eigentlich neu machen, nur um einen einzigen Fehler von 500 € wieder auszugleichen?
-- **Aspekte & Schwerpunkte:**
-  - **Die 1-10-100-Regel (Kosten-Explosion je Projektphase):**
-    - *In der AV / am CAD entdeckt (Faktor 1):* Ein Maßfehler oder falscher Beschlag fällt bei der Kontrolle der Zeichnung auf $\rightarrow$ 5 Minuten Korrektur am PC (Kosten: ~10 CHF/€).
-    - *In der Werkstatt / beim Zusammenbau entdeckt (Faktor 10):* Das Teil ist schon gefräst und bekantet $\rightarrow$ Maschine neu rüsten, Material neu zuschneiden, Zeitverlust im Bankraum (Kosten: ~100–300 CHF/€).
-    - *Erst auf der Baustelle / beim Kunden entdeckt (Faktor 100):* Zwei Monteure stehen beim Kunden, das Möbel passt nicht $\rightarrow$ Abbruch, Rückfahrt, Eil-Nachfertigung in der Werkstatt (bringt dort den laufenden Plan durcheinander!), zweite Anfahrt, verärgerter Kunde, verzögerte Rechnungsstellung (Kosten: schnell 1.000–2.500 CHF/€).
-  - **Die schmerzhafte Gewinn-Rechnung:** Bei 5 % bis 8 % Nettoumsatzrendite im Handwerk bedeutet ein einziger Fehler, der **1.000 CHF/€** kostet, dass der Betrieb **12.500 bis 20.000 CHF/€ neuen Umsatz** komplett fehlerfrei abarbeiten muss, nur um wieder bei Null zu sein!
-  - **Lösung / Fehlerkultur:** Nicht „Schuldige suchen“, sondern Prüfpunkte (Vier-Augen-Prinzip in der AV, Freigabezeichnung, Probe-Zusammenbau) genau dort einbauen, wo Fehler noch fast nichts kosten.
 
 ### 18. Was kostet es, NICHT zu entscheiden? (Der unsichtbare Preis des Aufschiebens)
 - **Kernfrage:** Warum ist „Wir warten erst mal ab“ oder „Das entscheide ich später“ im Betriebsalltag oft die allerteuerste Entscheidung überhaupt?
@@ -164,8 +110,74 @@
   - **Psychologie dahinter:** Aus Angst vor einer *falschen* Entscheidung trifft man *gar keine* – und übersieht, dass der Status quo jeden einzelnen Tag Geld kostet (*Cost of Inaction*).
   - **Praxis-Regel für mehr Tempo:** Eine 80-%-Entscheidung *heute* (die man im Lauf korrigieren kann) ist im Handwerk fast immer wirtschaftlicher als eine 100-%-Entscheidung in sechs Monaten.
 
+### 19. Vom Fachkräftemangel zum Verdrängungswettbewerb: Wenn KI Akademiker ins Handwerk treibt
+- **Kernfrage:** Was passiert mit dem Schreiner- und Handwerksmarkt, wenn junge Menschen wegen KI vermehrt auf ein klassisches Büro-/Akademiker-Studium verzichten, ins Handwerk strömen und dort nicht nur als Mitarbeiter arbeiten, sondern neue, digital-affine Betriebe gründen?
+- **Aspekte & Schwerpunkte:**
+  - **Die Trendwende am Arbeitsmarkt:** KI übernimmt immer mehr klassische Einstiegs- und Wissensjobs (Büro, Verwaltung, Junior-Analysten, Programmierer, Recht, Marketing). Das Handwerk gilt plötzlich als „KI-sicherer Hafen“ mit echtem, sichtbarem Ergebnis.
+  - **Folge 1 – Entspannung am Personalmarkt, aber neue Ansprüche:** Es kommen wieder mehr (und oft sehr gut gebildete, digital-affine) junge Leute und Quereinsteiger ins Handwerk. Diese erwarten aber moderne Prozesse, saubere digitale Werkzeuge und keine Zettelwirtschaft aus den 90ern.
+  - **Folge 2 – Mehr Neugründungen & schärferer Wettbewerb um denselben Topf:** Ehemalige Studenten oder Quereinsteiger bleiben nicht alle Gesellen. Viele bringen BWL-, IT-, Marketing- und KI-Wissen mit, gründen eigene Betriebe (oder übernehmen bestehende) und kämpfen extrem professionell um denselben regionalen Kunden-Topf.
+  - **Das Ende des „Selbstläufer-Marktes“:** Jahrelang hatten Handwerksbetriebe volle Auftragsbücher, einfach weil es zu wenig Betriebe gab („Kunde muss froh sein, wenn überhaupt jemand Zeit hat“). Wenn mehr Betriebe um das gleiche Marktvolumen konkurrieren, gewinnen nicht mehr alle automatisch.
+  - **Was etablierte Betriebe jetzt tun müssen:**
+    - *Effizienz & Durchlaufzeit:* Wer durch unklare Prozesse, hohe Fehlerquoten oder veraltete AV zu teuer oder zu langsam produziert, wird von schlank organisierten neuen Mitbewerbern überholt.
+    - *Positionierung & Außenwirkung:* Professioneller Auftritt, schnelle Angebotserstellung, verlässliche Kommunikation.
+    - *Kombination aus Tradition & Moderne:* Jahrzehntelange handwerkliche Erfahrung ist ein riesiger Vorsprung – aber nur, wenn sie mit modernen Prozessen und digitaler Klarheit kombiniert wird.
+
+### 20. Warum Digitalisierung mit dem Software-Kauf erst beginnt (und der eigentliche Kostenblock ungeschulte Mitarbeiter sind)
+- **Kernfrage:** Warum glauben viele Betriebe, mit der Unterschrift unter dem Kaufvertrag für ein ERP- oder CAD-System sei die Digitalisierung erledigt – und warum ist nicht die Lizenz das Teure, sondern Mitarbeiter, die das Werkzeug im Alltag nicht richtig bedienen können?
+- **Aspekte & Schwerpunkte:**
+  - **Der Irrglaube beim Einkauf:** Bei der Anschaffung wird um jeden Franken/Euro Lizenzgebühr verhandelt, aber bei Schulung, Einführung und Prozessanpassung wird gespart. Dabei ist der Kauf nur der Startschuss (wie wenn man eine CNC kauft und niemanden hat, der sie programmieren kann).
+  - **Was wirklich teuer ist (Die versteckten Kosten ungeschulter Mitarbeiter):**
+    - *Zeitverlust & Frust:* Mitarbeiter klicken sich unsicher durch Menüs, brauchen dreimal so lange oder bauen sich aus Hilflosigkeit wieder eigene Excel-Listen und Schatten-Abläufe drumherum.
+    - *Folgefehler im System:* Wer das Programm nicht versteht, pflegt Daten falsch ein, legt Artikel doppelt an oder überspringt Pflichtfelder – was die gesamte Nachkalkulation und Übergabe in die Werkstatt zerschießt.
+    - *Ungenutztes Potenzial:* Man bezahlt 100 % einer mächtigen Software, nutzt aber im Alltag nur 15 % davon wie eine teure Schreibmaschine.
+  - **Wie es richtig geht:** Schulung ist kein einmaliger Tag bei der Installation, sondern ein laufender Prozess (Nachschulungen nach 3–6 Monaten, interne Key-User aufbauen, kurze Video-/Klickanleitungen für wiederkehrende Abläufe im Betrieb festhalten).
+
+### 21. Das „Interne Kunden-Prinzip“ (Kaizen / Lean Management): Warum jeder für seinen nächsten Schnittstellen-Partner arbeiten sollte
+- **Fachbegriffe (Deutsch & Japanisch):**
+  - **Deutscher Fachbegriff:** **Internes Kunden-Lieferanten-Prinzip** (oder **Prinzip des internen Kunden**: *„Der nächste Prozessschritt ist dein Kunde“*) aus dem **Lean Management / Kaizen**. Ergänzend dazu: **Vorausschauende Arbeitsvorbereitung / Rüstoptimierung** (*Dandori*) und **vorausschauendes Mitdenken für den Nächsten** (*Kikubari*).
+  - **Japanischer Ursprung:** *Ato-kōtei wa o-kyaku-sama* (後工程はお客様 – geprägt im Toyota-Produktionssystem) sowie *Jidoka* (keinen Fehler an die nächste Station weitergeben).
+- **Kernfrage:** Wie verändert sich der Alltag in einer Schreinerei, wenn jede Abteilung (Verkauf $\rightarrow$ AV $\rightarrow$ Zuschnitt/CNC $\rightarrow$ Bankraum $\rightarrow$ Montage) den jeweils nächsten Kollegen als ihren wichtigsten „Kunden“ betrachtet und alles so übergibt, dass dieser es maximal einfach hat?
+- **Aspekte & Schwerpunkte:**
+  - **Schluss mit dem „Über-den-Zaun-Werfen“:** Oft denkt jeder nur bis zu seiner eigenen Tischkante (*„Hauptsache mein CAD-Plan ist fertig, den Rest soll die Werkstatt schauen“* oder *„Hauptsache die Teile liegen auf der Palette, wie der Monteur das einbaut, ist sein Problem“*).
+  - **Praxis-Beispiele an den Schnittstellen der Schreinerei:**
+    - *Verkauf an AV:* Alle Kundenwünsche, Maße und Sonderdetails sind sauber dokumentiert – die AV muss nicht erst fünfmal nachfragen.
+    - *AV an Werkstatt:* Zeichnungen, Stücklisten und CNC-Programme sind so klar und vollständig aufbereitet, dass an der Maschine und im Bankraum null Such- oder Rückfragezeit entsteht.
+    - *Werkstatt an Montage:* Kommissionswagen und Lieferwagen sind in exakt der Reihenfolge gepackt, wie auf der Baustelle abgeladen und montiert wird – inklusive aller Beschläge, Schrauben, Pläne und Kleinteile.
+    - *Montage an Büro (Abrechnung):* Abnahmeprotokoll, Fotos und eventuelle Regiearbeiten/Nachträge kommen sauber zurück, damit die Rechnung in 5 Minuten rausgehen kann.
+  - **Der wirtschaftliche Hebel:** Wenn jeder an seiner Schnittstelle 10 Minuten mehr in eine perfekte Übergabe investiert, spart der nachfolgende Kollege 60 Minuten Such-, Rückfrage- und Nacharbeitszeit.
+
+### 22. Was kostet eine Unterbrechung? (Der „Sägeblatt-Effekt“ im Kopf)
+- **Kernfrage:** Warum dauert eine „kurze Frage von 2 Minuten“ in der Arbeitsvorbereitung, am CAD oder in der Werkstatt in Wahrheit 15 bis 20 Minuten – und wie schützt man seinen Betrieb vor dem permanenten Rüstzeit-Verlust im Kopf?
+- **Aspekte & Schwerpunkte:**
+  - **Die Wissenschaft & Realität dahinter (Rüstzeit im Kopf):** Wenn ein Schreiner an der Maschine für 2 Minuten ein anderes Profil fräsen soll, weiß jeder: Maschine umrüsten dauert 20 Minuten, das macht man nicht zwischendurch! Aber beim Denken (in der AV, Kalkulation oder komplexen Konstruktion) glauben alle, man könne jederzeit kurz reinrufen: *„Hast du mal kurz 2 Minuten?“*
+  - **Die Rechnung einer einzigen Unterbrechung:**
+    - 2 Minuten das eigentliche Gespräch / Telefonat / E-Mail-Popup.
+    - 10–15 Minuten mentale Wiedereinarbeitungszeit (*„Wo war ich gerade in der Stückliste? Welches Maß hatte ich im Kopf? Welchen Beschlag wollte ich prüfen?“*).
+    - **Höhere Fehlerquote:** Die meisten Maß-, Bestell- und Konstruktionsfehler passieren exakt in dem Moment, in dem man nach einer Unterbrechung wieder ansetzt und einen gedanklichen Schritt überspringt.
+  - **Hochrechnung auf den Betrieb:** 5 Mitarbeiter in Büro/AV $\times$ nur 6 Unterbrechungen am Tag $\times$ 10 Minuten Rüstzeitverlust = **5 Stunden verlorene hochbezahlte Facharbeitszeit pro Tag** (über 1.000 Stunden im Jahr!), ohne dass ein einziges Möbelstück mehr gezeichnet wurde.
+  - **Praktische Lösungen für den Schreineralltag:**
+    - *Feste Fokus- & Rückfragezeiten:* Statt wegen jeder Kleinigkeit sofort ins Büro zu laufen oder anzurufen, werden Fragen gesammelt und zu festen Zeiten geklärt (außer bei echtem Maschinenstillstand).
+    - *Bessere Vorbereitung (Schnittstellen-Prinzip):* Die meisten Unterbrechungen in der AV kommen aus der Werkstatt oder von der Baustelle, weil auf den Plänen Infos fehlen – saubere Pläne halbieren die Rückfragen automatisch.
+    - *Benachrichtigungen ausschalten:* E-Mail-Programm und WhatsApp während der konzentrierten CAD-/Kalkulationsarbeit schließen statt bei jedem „Pling“ aus dem Konzept gerissen zu werden.
+
+### 23. Passwort-Manager im Betrieb: Schluss mit Post-its am Monitor und „Wer hat den Login für den Lieferanten-Shop?“
+- **Kernfrage:** Warum kosten Zettelwirtschaft bei Passwörtern, im Browser gespeicherte Logins und „Passwort vergessen“-Klicks im Betriebsalltag jeden Tag Zeit und Nerven – und wie löst ein Passwort-Manager für Teams das Problem in einer Stunde?
+- **Aspekte & Schwerpunkte:**
+  - **Die Realität in vielen Büros & Werkstätten:**
+    - Das Passwort für den Beschlaghändler-Shop (Häfele, OPO Oeschger, Koch, Würth etc.) klebt als Post-it unter der Tastatur oder steht in einer ungeschützten `Passwörter.xlsx` auf dem Server.
+    - Ein Mitarbeiter ist im Urlaub und der Kollege kommt nicht ins Portal, weil der Login nur lokal im Chrome-Browser gespeichert war (oder der 2-Faktor-Code aufs private Handy des Kollegen geht).
+    - Überall wird dasselbe unsichere Standard-Passwort (`Schreinerei2024!`) verwendet – ein riesiges Sicherheitsrisiko.
+  - **Was ein Team-Passwort-Manager (z. B. Bitwarden, 1Password, Keeper, Proton Pass) im Alltag verändert:**
+    - *Geteilte Tresore (Vaults):* Ein Tresor für „Einkauf & Lieferanten-Shops“ (für AV und Büro), einer für „Werkstatt/Maschinen-Portale“ und ein streng geschützter für „Geschäftsleitung / Finanzen / Verwaltung“.
+    - *Null Suchzeit:* 1-Klick-Login am PC und auf dem Tablet/Smartphone auf der Baustelle – inklusive integrierter 2-Faktor-Codes (TOTP), sodass niemand mehr aufs Handy des Chefs warten muss.
+    - *Sauberes Onboarding & Offboarding:* Neuer Mitarbeiter startet $\rightarrow$ in 2 Minuten hat er Zugriff auf alle relevanten Shops. Mitarbeiter verlässt den Betrieb $\rightarrow$ 1 Klick entzieht die Zugriffe, ohne dass man 40 Passwörter manuell kennen oder weitergeben musste.
+
 ---
 
 ## Erledigte Themen (Archiv)
 
-*(Aktuell noch keine Einträge – erledigte Themen können hier dokumentiert oder komplett gelöscht werden.)*
+- **2026-12-14:** *Was kostet ein eigener Server wirklich? Eine ehrliche 5-Jahres-Rechnung für Schreinereien* (`src/content/blog/was-kostet-ein-server-schreinerei.md` – ehem. Idee 10)
+- **2026-12-07:** *Kostenblock oder echte Investition? Wann sich Digitalisierung in der Schreinerei rechnet* (`src/content/blog/investitionsrechnung-digitalisierung-schreinerei.md` – ehem. Idee 9)
+- **2026-11-30:** *Was ein Fehler wirklich kostet: Die 1-10-100-Regel in der Schreinerei* (`src/content/blog/was-kostet-ein-fehler-schreinerei.md` – ehem. Idee 17)
+- **2026-11-23:** *Volle Auftragsbücher, magerer Gewinn: 5 versteckte Geldfresser im Schreineralltag* (`src/content/blog/versteckte-geldfresser-schreinerei.md` – ehem. Idee 15)
+- **2026-11-16:** *Von der Datenpflege zur echten Kennzahl: Warum Zahlen kein Holz hobeln, aber zeigen, wo das Geld bleibt* (`src/content/blog/kennzahlen-schreinerei.md`, ehem. Idee 14)

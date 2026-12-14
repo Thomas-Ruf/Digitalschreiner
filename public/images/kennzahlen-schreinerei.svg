@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" role="img" aria-label="Von der Datenpflege zur echten Kennzahl: Basis im Alltag, vier Kennzahlen und gezielte Führung">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="100%" stop-color="#111C30"/>
+    </linearGradient>
+    <linearGradient id="tealCard" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#132A34"/>
+      <stop offset="100%" stop-color="#0F212B"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="920" height="400" fill="url(#bg)"/>
+
+  <g stroke="#ffffff" stroke-opacity="0.04" stroke-width="1">
+    <path d="M0 80H920M0 160H920M0 240H920M0 320H920"/>
+    <path d="M184 0V400M368 0V400M552 0V400M736 0V400"/>
+  </g>
+
+  <!-- Column 1: Basis -->
+  <g transform="translate(18, 18)">
+    <rect width="272" height="292" rx="16" fill="#172033" stroke="#334155" stroke-width="2"/>
+    <rect x="16" y="16" width="188" height="30" rx="7" fill="#1E293B"/>
+    <circle cx="32" cy="31" r="5.5" fill="#94A3B8"/>
+    <text x="45" y="36" fill="#E2E8F0" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="14.5" font-weight="700" letter-spacing="0.4">1. DATENBASIS</text>
+
+    <rect x="16" y="60" width="240" height="64" rx="10" fill="#1E293B"/>
+    <text x="28" y="87" fill="#F8FAFC" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="16.5" font-weight="600">Einkaufspreise &amp; Sätze</text>
+    <text x="28" y="110" fill="#94A3B8" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="13.5">Aktuelle Stammdaten im ERP</text>
+
+    <rect x="16" y="136" width="240" height="64" rx="10" fill="#1E293B"/>
+    <text x="28" y="163" fill="#F8FAFC" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="16.5" font-weight="600">Tägliche Zeiterfassung</text>
+    <text x="28" y="186" fill="#94A3B8" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="13.5">Echte Ist-Stunden statt Schätzung</text>
+
+    <rect x="16" y="212" width="240" height="64" rx="10" fill="#1E293B"/>
+    <text x="28" y="239" fill="#F8FAFC" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="16.5" font-weight="600">Material &amp; Regie buchen</text>
+    <text x="28" y="262" fill="#94A3B8" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="13.5">Saubere Zuordnung pro Auftrag</text>
+  </g>
+
+  <!-- Arrow 1 -->
+  <g transform="translate(307, 164)">
+    <circle r="16" fill="#1E293B" stroke="#475569" stroke-width="2"/>
+    <path d="M-6 0H6M1 -5L6 0L1 5" fill="none" stroke="#CBD5E1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Column 2: 4 Kennzahlen -->
+  <g transform="translate(324, 18)">
+    <rect width="272" height="292" rx="16" fill="#172033" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="2"/>
+    <rect x="16" y="16" width="212" height="30" rx="7" fill="#172E46"/>
+    <circle cx="32" cy="31" r="5.5" fill="#38BDF8"/>
+    <text x="45" y="36" fill="#7DD3FC" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="14.5" font-weight="700" letter-spacing="0.4">2. VIER KENNZAHLEN</text>
+
+    <rect x="16" y="60" width="240" height="50" rx="9" fill="#1E293B"/>
+    <text x="28" y="91" fill="#F8FAFC" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="15.5" font-weight="600">Wertschöpfung / Std.</text>
+
+    <rect x="16" y="118" width="240" height="50" rx="9" fill="#1E293B"/>
+    <text x="28" y="149" fill="#F8FAFC" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="15.5" font-weight="600">Soll-Ist nach Kostenstelle</text>
+
+    <rect x="16" y="176" width="240" height="50" rx="9" fill="#1E293B"/>
+    <text x="28" y="207" fill="#F8FAFC" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="15.5" font-weight="600">Produktivitätsgrad (%)</text>
+
+    <rect x="16" y="234" width="240" height="44" rx="9" fill="#1E293B"/>
+    <text x="28" y="262" fill="#F8FAFC" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="15.5" font-weight="600">Tage bis Schlussrechnung</text>
+  </g>
+
+  <!-- Arrow 2 -->
+  <g transform="translate(613, 164)">
+    <circle r="16" fill="#0D9488" stroke="#0B1220" stroke-width="3"/>
+    <path d="M-6 0H6M1 -5L6 0L1 5" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Column 3: Gezielte Führung -->
+  <g transform="translate(630, 18)">
+    <rect width="272" height="292" rx="16" fill="url(#tealCard)" stroke="#0D9488" stroke-width="2.5"/>
+    <rect x="16" y="16" width="222" height="30" rx="7" fill="#0F3D3A"/>
+    <circle cx="32" cy="31" r="5.5" fill="#2DD4BF"/>
+    <text x="45" y="36" fill="#5EEAD4" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="14.5" font-weight="700" letter-spacing="0.4">3. KLARE FÜHRUNG</text>
+
+    <rect x="16" y="60" width="240" height="64" rx="10" fill="#16353F"/>
+    <text x="28" y="87" fill="#FFFFFF" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="16.5" font-weight="600">Engpass sofort sehen</text>
+    <text x="28" y="110" fill="#CBD5E1" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="13.5">Fakten statt Druck am falschen Ort</text>
+
+    <rect x="16" y="136" width="240" height="64" rx="10" fill="#16353F"/>
+    <text x="28" y="163" fill="#FFFFFF" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="16.5" font-weight="600">Ehrliche Preisgrenzen</text>
+    <text x="28" y="186" fill="#CBD5E1" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="13.5">Wissen, welche Aufträge rentieren</text>
+
+    <rect x="16" y="212" width="240" height="64" rx="10" fill="#16353F"/>
+    <text x="28" y="239" fill="#FFFFFF" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="16.5" font-weight="600">Gezielt nachjustieren</text>
+    <text x="28" y="262" fill="#CBD5E1" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="13.5">Abläufe laufend verbessern</text>
+  </g>
+
+  <!-- Bottom Banner -->
+  <g transform="translate(18, 326)">
+    <rect width="884" height="56" rx="12" fill="#0F2933" stroke="#0D9488" stroke-width="1.5"/>
+    <text x="442" y="34" text-anchor="middle" fill="#F8FAFC" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="17.5" font-weight="600">Zahlen hobeln kein Brett, zeigen aber präzise, wo sich die Arbeit unter dem Strich auszahlt.</text>
+  </g>
+</svg>

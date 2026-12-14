@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" role="img" aria-label="Investitionsrechnung Digitalisierung: Jährlicher Reibungsverlust von rund 40'000 CHF gegenüber gezielter Prozess-Investition">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="100%" stop-color="#111C30"/>
+    </linearGradient>
+    <linearGradient id="tealCard" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#132A34"/>
+      <stop offset="100%" stop-color="#0F212B"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="920" height="400" fill="url(#bg)"/>
+
+  <g stroke="#ffffff" stroke-opacity="0.04" stroke-width="1">
+    <path d="M0 80H920M0 160H920M0 240H920M0 320H920"/>
+    <path d="M184 0V400M368 0V400M552 0V400M736 0V400"/>
+  </g>
+
+  <!-- Left Card: Status Quo -->
+  <g transform="translate(16, 16)">
+    <rect width="426" height="368" rx="18" fill="#172033" stroke="#334155" stroke-width="2"/>
+    <rect x="18" y="16" width="286" height="34" rx="8" fill="#3B1D2A"/>
+    <circle cx="36" cy="33" r="6.5" fill="#F87171"/>
+    <text x="51" y="39" fill="#FCA5A5" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" letter-spacing="0.4">KOSTEN DES ABWARTENS</text>
+
+    <rect x="18" y="64" width="390" height="68" rx="10" fill="#1E293B"/>
+    <text x="32" y="91" fill="#F8FAFC" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="18.5" font-weight="600">5 Personen × 20 Min. pro Tag</text>
+    <text x="32" y="115" fill="#94A3B8" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="14.5">Abtippen, Preissuche, Zettel &amp; Rückfragen</text>
+
+    <rect x="18" y="142" width="390" height="68" rx="10" fill="#1E293B"/>
+    <text x="32" y="169" fill="#F8FAFC" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="18.5" font-weight="600">367 verlorene Stunden / Jahr</text>
+    <text x="32" y="193" fill="#94A3B8" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="14.5">Hochbezahlte Fachzeit in Büro &amp; AVOR</text>
+
+    <rect x="18" y="220" width="390" height="62" rx="10" fill="#1E293B"/>
+    <text x="32" y="246" fill="#F8FAFC" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="17.5" font-weight="600">Unsichtbar in der Buchhaltung</text>
+    <text x="32" y="268" fill="#94A3B8" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="14.5">Keine Rechnung, aber jeden Monat auf dem Lohn</text>
+
+    <rect x="18" y="296" width="390" height="54" rx="10" fill="#2D1924" stroke="#7F1D1D" stroke-width="1.5"/>
+    <text x="213" y="329" text-anchor="middle" fill="#FCA5A5" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="18.5" font-weight="700">Verlust: 36'700 – 45'800 CHF / Jahr</text>
+  </g>
+
+  <!-- Center Arrow -->
+  <g transform="translate(460, 200)">
+    <circle r="22" fill="#0D9488" stroke="#0B1220" stroke-width="4.5"/>
+    <path d="M-8 0H8M2 -6L8 0L2 6" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Right Card: Gezielte Investition -->
+  <g transform="translate(478, 16)">
+    <rect width="426" height="368" rx="18" fill="url(#tealCard)" stroke="#0D9488" stroke-width="2.5"/>
+    <rect x="18" y="16" width="286" height="34" rx="8" fill="#0F3D3A"/>
+    <circle cx="36" cy="33" r="6.5" fill="#2DD4BF"/>
+    <text x="51" y="39" fill="#5EEAD4" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" letter-spacing="0.4">GEZIELTE PROZESS-INVESTITION</text>
+
+    <rect x="18" y="64" width="390" height="68" rx="10" fill="#16353F"/>
+    <text x="32" y="91" fill="#FFFFFF" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="18.5" font-weight="600">1. Ablauf vor dem Kauf klären</text>
+    <text x="32" y="115" fill="#CBD5E1" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="14.5">Schnittstelle CAD/ERP oder mobile BDE gezielt wählen</text>
+
+    <rect x="18" y="142" width="390" height="68" rx="10" fill="#16353F"/>
+    <text x="32" y="169" fill="#FFFFFF" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="18.5" font-weight="600">2. Einführung inkl. Schulung</text>
+    <text x="32" y="193" fill="#CBD5E1" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="14.5">z. B. 16'000 CHF im 1. Jahr, danach 3'600 CHF/Jahr</text>
+
+    <rect x="18" y="220" width="390" height="62" rx="10" fill="#16353F"/>
+    <text x="32" y="246" fill="#FFFFFF" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="17.5" font-weight="600">3. Mehr Kapazität &amp; Tempo</text>
+    <text x="32" y="268" fill="#CBD5E1" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="14.5">Schnellere Offerten &amp; weniger Kopf-Monopole</text>
+
+    <rect x="18" y="296" width="390" height="54" rx="10" fill="#0D9488"/>
+    <text x="213" y="329" text-anchor="middle" fill="#FFFFFF" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="18.5" font-weight="700">Amortisiert in unter 12 Monaten</text>
+  </g>
+</svg>

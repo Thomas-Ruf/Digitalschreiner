@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" role="img" aria-label="Die 1-10-100-Regel in der Schreinerei: Kostenexplosion von 20 CHF in der AVOR bis 2'000 CHF auf der Montage">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="100%" stop-color="#111C30"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="920" height="400" fill="url(#bg)"/>
+
+  <g stroke="#ffffff" stroke-opacity="0.04" stroke-width="1">
+    <path d="M0 80H920M0 160H920M0 240H920M0 320H920"/>
+    <path d="M184 0V400M368 0V400M552 0V400M736 0V400"/>
+  </g>
+
+  <!-- Stage 1: AVOR -->
+  <g transform="translate(18, 18)">
+    <rect width="272" height="284" rx="16" fill="#122B34" stroke="#0D9488" stroke-width="2.5"/>
+    <rect x="18" y="16" width="176" height="30" rx="7" fill="#0F3D3A"/>
+    <text x="30" y="36" fill="#5EEAD4" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="14.5" font-weight="700" letter-spacing="0.5">FAKTOR 1 · AVOR</text>
+
+    <text x="18" y="102" fill="#FFFFFF" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="40" font-weight="800">~ 20 CHF</text>
+    <text x="18" y="128" fill="#5EEAD4" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Vor Produktionsfreigabe entdeckt</text>
+
+    <line x1="18" y1="148" x2="254" y2="148" stroke="#1E4E5A" stroke-width="1.5"/>
+
+    <text x="18" y="178" fill="#E2E8F0" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="15">• 10 Min. Korrektur am CAD</text>
+    <text x="18" y="206" fill="#E2E8F0" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="15">• Kein Materialverschnitt</text>
+    <text x="18" y="234" fill="#E2E8F0" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="15">• Terminplan bleibt stabil</text>
+    <text x="18" y="262" fill="#2DD4BF" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="14.5" font-weight="700">Beste Stelle für Prüfpunkte</text>
+  </g>
+
+  <!-- Multiplier 10x -->
+  <g transform="translate(307, 160)">
+    <circle r="18" fill="#3B2A14" stroke="#F59E0B" stroke-width="2"/>
+    <text x="0" y="5" text-anchor="middle" fill="#FCD34D" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="800">×10</text>
+  </g>
+
+  <!-- Stage 10: Werkstatt -->
+  <g transform="translate(324, 18)">
+    <rect width="272" height="284" rx="16" fill="#231F1B" stroke="#D97706" stroke-width="2"/>
+    <rect x="18" y="16" width="214" height="30" rx="7" fill="#3B2A14"/>
+    <text x="30" y="36" fill="#FCD34D" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="14.5" font-weight="700" letter-spacing="0.5">FAKTOR 10 · WERKSTATT</text>
+
+    <text x="18" y="102" fill="#FFFFFF" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="40" font-weight="800">~ 300 CHF</text>
+    <text x="18" y="128" fill="#FCD34D" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Im Bankraum / Zuschnitt entdeckt</text>
+
+    <line x1="18" y1="148" x2="254" y2="148" stroke="#4B3820" stroke-width="1.5"/>
+
+    <text x="18" y="178" fill="#E2E8F0" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="15">• Platten neu holen &amp; rüsten</text>
+    <text x="18" y="206" fill="#E2E8F0" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="15">• CNC / Kante dazwischenschieben</text>
+    <text x="18" y="234" fill="#E2E8F0" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="15">• 2–3 Std. Arbeitsunterbruch</text>
+    <text x="18" y="262" fill="#FBBF24" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="14.5" font-weight="700">Unruhe im Produktionsplan</text>
+  </g>
+
+  <!-- Multiplier 100x -->
+  <g transform="translate(613, 160)">
+    <circle r="18" fill="#3B1D2A" stroke="#EF4444" stroke-width="2"/>
+    <text x="0" y="5" text-anchor="middle" fill="#FCA5A5" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="800">×100</text>
+  </g>
+
+  <!-- Stage 100: Montage -->
+  <g transform="translate(630, 18)">
+    <rect width="272" height="284" rx="16" fill="#261722" stroke="#EF4444" stroke-width="2.5"/>
+    <rect x="18" y="16" width="214" height="30" rx="7" fill="#451A24"/>
+    <text x="30" y="36" fill="#FCA5A5" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="14.5" font-weight="700" letter-spacing="0.5">FAKTOR 100 · MONTAGE</text>
+
+    <text x="18" y="102" fill="#FFFFFF" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="40" font-weight="800">~ 2'000 CHF</text>
+    <text x="18" y="128" fill="#FCA5A5" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Erst beim Kunden vor Ort entdeckt</text>
+
+    <line x1="18" y1="148" x2="254" y2="148" stroke="#5B2331" stroke-width="1.5"/>
+
+    <text x="18" y="178" fill="#E2E8F0" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="15">• Baustellen-Abbruch &amp; Rückfahrt</text>
+    <text x="18" y="206" fill="#E2E8F0" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="15">• Hektische Eil-Nachfertigung</text>
+    <text x="18" y="234" fill="#E2E8F0" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="15">• Zweite Anfahrt &amp; Kulanzabzug</text>
+    <text x="18" y="262" fill="#F87171" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="14.5" font-weight="700">Komplette Auftragsmarge weg</text>
+  </g>
+
+  <!-- Bottom Margin Leverage Banner -->
+  <g transform="translate(18, 318)">
+    <rect width="884" height="64" rx="12" fill="#2D1924" stroke="#EF4444" stroke-width="1.8"/>
+    <text x="442" y="28" text-anchor="middle" fill="#FCA5A5" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="14.5" font-weight="700" letter-spacing="0.4">DER UNTERSCHÄTZTE RENDITE-HEBEL (BEI 6 % REINGEWINNMARGE)</text>
+    <text x="442" y="51" text-anchor="middle" fill="#FFFFFF" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">1'500 CHF Fehlerkosten = 25'000 CHF fehlerfreier Zusatzumsatz nötig, nur um wieder bei Null zu sein</text>
+  </g>
+</svg>
